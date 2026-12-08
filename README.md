@@ -6,11 +6,10 @@
 
 **Walk away and the cable pulls your badge out: a CRACK mod**
 
-[![release](https://img.shields.io/github/v/release/Yukitus86/CRACK-CardPullOut?label=release&color=007ec6)](https://github.com/Yukitus86/CRACK-CardPullOut/releases/latest)
-[![downloads](https://img.shields.io/github/downloads/Yukitus86/CRACK-CardPullOut/total?label=downloads&color=4c1)](https://github.com/Yukitus86/CRACK-CardPullOut/releases)
-[![BepInEx 5](https://img.shields.io/badge/BepInEx-5.4.23-9b59b6)](https://github.com/BepInEx/BepInEx/releases)
-[![multiplayer](https://img.shields.io/badge/multiplayer-client--side-0078d6)](#faq)
-[![license](https://img.shields.io/github/license/Yukitus86/CRACK-CardPullOut?label=license&color=4c1)](LICENSE)
+[![Latest release](https://badgen.net/github/tag/Yukitus86/CRACK-CardPullOut?label=release&color=blue)](../../releases/latest)
+[![Downloads](https://badgen.net/github/assets-dl/Yukitus86/CRACK-CardPullOut/total)](../../releases)
+![Windows x64](https://img.shields.io/badge/Windows-x64-0078D6)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 [**Download**](https://github.com/Yukitus86/CRACK-CardPullOut/releases/latest) ·
 [Installation](#installation) ·
